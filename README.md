@@ -25,7 +25,14 @@ Japanese pixel-style fonts that evoke the displays of the PC-8801 / PC-9801 era,
 
 ## 使い方
 
-`.ttf` ファイルをダウンロードし、Windows では右クリックから「インストール」を選んでください。
+**[最新版をダウンロード](https://github.com/ruliciamisaki/RetroDotFonts/releases/latest)**
+
+リンク先の「Assets」から、使いたいフォントの zip を選んでください。
+
+- `RetroDotGothicN98` で始まる zip: RetroDotGothicN98 Regular / Bold
+- `RetroDotN88` で始まる zip: RetroDotTallN88 / RetroDotCompactN88
+
+zip を展開し、Windows では `.ttf` ファイルを右クリックして「インストール」を選んでください。
 文字サイズは 16 ピクセルの倍数が目安です。詳しくは各フォルダの `README.txt` をお読みください。
 
 ## ライセンス
